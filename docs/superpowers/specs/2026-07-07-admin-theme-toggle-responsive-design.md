@@ -10,7 +10,7 @@
 
 브레인스토밍이 진행되며 사용자가 세 차례에 걸쳐 스코프를 확장했다:
 1. "사용자/관리자 모두 반응형" — 실사용 확인 결과 my-profile-site는 이미 Mobile First로 대부분 구현되어 있었고(Footer·blog 목록만 소소 보완), profile-admin은 셸·테이블 3개·폼 2개가 반응형 처리 전무.
-2. "참고하라고 준 gc-dating-app(`https://github.com/mygithub05253/gc-dating-app.git`)의 admin 폴더처럼 기능을 어느 정도 가져와서 구현" — 확인해보니 `Frontend/admin`은 Next.js 14 + Tailwind v3 + shadcn/ui 패턴 + Radix 프리미티브로 지어진 정식 디자인 시스템("Ember Signal")이었음.
+2. "참고하라고 준 gc-dating-app(`https://github.com/dev-dongwon05253/gc-dating-app.git`)의 admin 폴더처럼 기능을 어느 정도 가져와서 구현" — 확인해보니 `Frontend/admin`은 Next.js 14 + Tailwind v3 + shadcn/ui 패턴 + Radix 프리미티브로 지어진 정식 디자인 시스템("Ember Signal")이었음.
 3. "가져오되 필요 없는 기능은 상관없고, 데이터분석·오류 처리 등 도움되는 기능을 우리 프로젝트에 맞게 커스터마이징" — 전체 이식이 아니라 선별적 벤치마킹으로 범위를 좁혀서 확정.
 
 이 설계 문서는 최종 확정된 범위를 기준으로 한다.

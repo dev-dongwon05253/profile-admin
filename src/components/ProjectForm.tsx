@@ -285,7 +285,7 @@ export function ProjectForm({
       </Field>
 
       <Field label="github" error={errors.github?.message}>
-        <input {...register("github")} className={inputClass} placeholder="예: https://github.com/mygithub05253/stock-agent" />
+        <input {...register("github")} className={inputClass} placeholder="예: https://github.com/dev-dongwon05253/stock-agent" />
       </Field>
 
       <Field

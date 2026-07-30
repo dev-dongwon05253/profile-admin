@@ -1,6 +1,6 @@
 # profile-admin
 
-개인 브랜딩 자동화 생태계의 관리자 웹. [content-hub](https://github.com/mygithub05253/content-hub)의
+개인 브랜딩 자동화 생태계의 관리자 웹. [content-hub](https://github.com/dev-dongwon05253/content-hub)의
 `projects/`·`drafts/`를 GitHub API로 커밋하는 서버리스 CRUD 도구다. `my-profile-site`(공개 사이트)와는
 별도 레포로 분리되어 있다 — 사용자/관리자 서사·배포·장애 영향 범위를 나눈다(ADR-9).
 
